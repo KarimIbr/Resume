@@ -2135,3 +2135,98 @@ body.no-scroll {
 .dark-mode .highlight-item:hover {
   background-color: rgba(59, 130, 246, 0.2);
 } 
+/* Websites voor zaken (/websites) */
+.ws-intro h1 {
+  font-size: clamp(1.8rem, 5vw, 3rem);
+  font-weight: 800;
+  max-width: 820px;
+  margin-bottom: 15px;
+  color: var(--dark-color);
+}
+.ws-lead {
+  font-size: 1.15rem;
+  color: var(--gray-color);
+  max-width: 640px;
+  margin-bottom: 25px;
+}
+.ws-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+.ws-actions .btn i { margin-right: 8px; }
+.ws-intro { padding-bottom: 60px; }
+.ws-grid,
+.ws-steps,
+.ws-demos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 24px;
+  list-style: none;
+  padding: 0;
+}
+.ws-price {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 24px;
+  margin-top: 40px;
+  padding: 30px;
+  border: 2px solid var(--primary-color);
+  border-radius: var(--border-radius-lg);
+}
+.ws-price p { color: var(--gray-color); margin: 0; }
+.ws-price-amount {
+  font-family: var(--heading-font);
+  font-size: 2rem;
+  font-weight: 800;
+  color: var(--primary-color) !important;
+}
+.ws-price-amount span { font-size: 1rem; font-weight: 600; color: var(--gray-color); }
+.ws-price-note { grid-column: 1 / -1; font-weight: 600; }
+.ws-step-nr {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: var(--primary-color);
+  color: white;
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+.ws-demo { display: block; color: var(--dark-color); }
+.ws-demo .project-preview { display: block; max-width: none; min-width: 0; margin-bottom: 15px; }
+.ws-demo .project-preview img { display: block; }
+.ws-demo .tag { margin-bottom: 6px; }
+.ws-contact { max-width: 640px; margin: 0 auto; }
+.dark-mode .ws-intro h1,
+.dark-mode .ws-demo { color: #f8fafc; }
+.ws-grid { grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); }
+@media (max-width: 576px) {
+  .ws-grid { gap: 12px; }
+  .ws-grid .highlight-card {
+    display: grid;
+    grid-template-columns: 48px 1fr;
+    column-gap: 15px;
+    padding: 18px;
+  }
+  .ws-grid .highlight-icon { grid-row: span 2; width: 48px; height: 48px; margin: 0; }
+  .ws-grid .highlight-card h3 { font-size: 18px; margin-bottom: 4px; }
+  .ws-grid .highlight-card p { margin: 0; }
+  .ws-actions .btn { flex: 1 1 140px; }
+}
+.modern-nav .nav-links a,
+.modern-nav .logo-text { white-space: nowrap; }
+@media (min-width: 769px) and (max-width: 1100px) {
+  .modern-nav .nav-links li { margin: 0 8px; }
+  .modern-nav .nav-links a { font-size: 14px; }
+}
+@media (min-width: 769px) and (max-width: 960px) {
+  .modern-nav .container { flex-wrap: wrap; }
+  .modern-nav .nav-links { order: 3; width: 100%; justify-content: center; padding-top: 8px; }
+}
+.ws-contact .contact-item { flex-direction: row; align-items: flex-start; text-align: left; }
+.ws-contact .contact-item i { margin: 5px 15px 0 0; }
+.ws-contact .contact-item p { word-break: break-word; }
+.ws-contact .contact-item h3 { font-size: 1.1rem; margin-bottom: 5px; color: var(--dark-color); }

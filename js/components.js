@@ -6,7 +6,8 @@
     ['projects.html', 'Projects'],
     ['experience.html', 'Experience'],
     ['resume.html', 'Resume'],
-    ['contact.html', 'Contact']
+    ['contact.html', 'Contact'],
+    ['websites.html', 'Websites voor zaken']
   ];
 
   const currentPage = window.location.pathname.replace(/\/$/, '');
