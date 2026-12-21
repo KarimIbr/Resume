@@ -9,7 +9,7 @@
       content="Een eenvoudige, mooie website voor je bakkerij, beenhouwerij, café of kapsalon in Antwerpen. Eenmalig €500, gratis ontwerp vooraf. Hosting en kleine aanpassingen voor €15 per maand, maandelijks opzegbaar."
     />
     <link rel="stylesheet" href="../css/styles.css" />
-    <link rel="stylesheet" href="../css/modern.css" />
+    <link rel="stylesheet" href="../css/modern.css?v=2" />
     <link
       rel="stylesheet"
       href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
@@ -44,6 +44,46 @@
           <a href="mailto:KarimKhaledIbrahim2003@gmail.com" class="btn btn-outline"
             ><i class="fas fa-envelope" aria-hidden="true"></i> Mail me</a
           >
+        </div>
+        <h2 class="ws-label">Voorbeelden</h2>
+        <p class="ws-sub">Tik op een voorbeeld om de echte website te openen.</p>
+        <div class="ws-demos">
+          <a class="ws-demo" href="/demos/bakkerij-korenbloem/">
+            <span class="project-preview"
+              ><img src="../img/demo-bakkerij-korenbloem.png" alt="Website van Bakkerij Korenbloem" loading="lazy" width="1280" height="860"
+            /></span>
+            <span class="tag">Voorbeeld, fictieve zaak</span>
+            <h3>Bakkerij Korenbloem</h3>
+          </a>
+          <a class="ws-demo" href="/demos/cafe-de-gulden-tap/">
+            <span class="project-preview"
+              ><img src="../img/demo-cafe-de-gulden-tap.png" alt="Website van Café De Gulden Tap" loading="lazy" width="1280" height="860"
+            /></span>
+            <span class="tag">Voorbeeld, fictieve zaak</span>
+            <h3>Café De Gulden Tap</h3>
+          </a>
+          <a class="ws-demo" href="/demos/kapsalon-lena/">
+            <span class="project-preview"
+              ><img src="../img/demo-kapsalon-lena.png" alt="Website van Kapsalon Lena" loading="lazy" width="1280" height="860"
+            /></span>
+            <span class="tag">Voorbeeld, fictieve zaak</span>
+            <h3>Kapsalon Lena</h3>
+          </a>
+        </div>
+        <div class="ws-contact-bar" id="contact">
+          <div class="ws-contact-info">
+            <p><i class="fas fa-phone" aria-hidden="true"></i> <a href="tel:+32498187155">+32 498 18 71 55</a> <span>(ook WhatsApp)</span></p>
+            <p><i class="fas fa-envelope" aria-hidden="true"></i> <a href="mailto:KarimKhaledIbrahim2003@gmail.com">KarimKhaledIbrahim2003@gmail.com</a></p>
+            <p><i class="fas fa-location-dot" aria-hidden="true"></i> Antwerpen</p>
+            <!-- Ondernemingsnummer toevoegen zodra je het hebt:
+            <p><i class="fas fa-building" aria-hidden="true"></i> Ondernemingsnummer BE 0XXX.XXX.XXX</p>
+            -->
+          </div>
+          <div class="ws-actions">
+            <a href="tel:+32498187155" class="btn btn-primary btn-sm"><i class="fas fa-phone" aria-hidden="true"></i> Bel me</a>
+            <a href="https://wa.me/32498187155" class="btn btn-primary btn-sm"><i class="fab fa-whatsapp" aria-hidden="true"></i> WhatsApp</a>
+            <a href="mailto:KarimKhaledIbrahim2003@gmail.com" class="btn btn-outline btn-sm"><i class="fas fa-envelope" aria-hidden="true"></i> Mail me</a>
+          </div>
         </div>
       </div>
     </section>
@@ -128,42 +168,9 @@
       </div>
     </section>
 
-    <section class="highlights-section">
-      <div class="container">
-        <div class="section-header modern-header">
-          <h2>Voorbeelden</h2>
-          <div class="section-line"></div>
-          <p class="section-subtitle">Tik op een voorbeeld om de echte website te openen</p>
-        </div>
-        <div class="ws-demos">
-          <a class="ws-demo" href="/demos/bakkerij-korenbloem/">
-            <span class="project-preview"
-              ><img src="../img/demo-bakkerij-korenbloem.png" alt="Website van Bakkerij Korenbloem" loading="lazy" width="1280" height="860"
-            /></span>
-            <span class="tag">Voorbeeld, fictieve zaak</span>
-            <h3>Bakkerij Korenbloem</h3>
-          </a>
-          <a class="ws-demo" href="/demos/cafe-de-gulden-tap/">
-            <span class="project-preview"
-              ><img src="../img/demo-cafe-de-gulden-tap.png" alt="Website van Café De Gulden Tap" loading="lazy" width="1280" height="860"
-            /></span>
-            <span class="tag">Voorbeeld, fictieve zaak</span>
-            <h3>Café De Gulden Tap</h3>
-          </a>
-          <a class="ws-demo" href="/demos/kapsalon-lena/">
-            <span class="project-preview"
-              ><img src="../img/demo-kapsalon-lena.png" alt="Website van Kapsalon Lena" loading="lazy" width="1280" height="860"
-            /></span>
-            <span class="tag">Voorbeeld, fictieve zaak</span>
-            <h3>Kapsalon Lena</h3>
-          </a>
-        </div>
-      </div>
-    </section>
-
     <!-- Plaats voor 1 of 2 echte klantreacties later. Geen verzonnen reacties toevoegen. -->
 
-    <section class="featured-section">
+    <section class="highlights-section">
       <div class="container">
         <div class="section-header modern-header">
           <h2>Over mij</h2>
@@ -177,66 +184,15 @@
               buurt. Je spreekt altijd rechtstreeks met mij, zonder
               tussenpersonen.
             </p>
+            <div class="about-buttons">
+              <a href="tel:+32498187155" class="btn btn-primary">Bel me</a>
+              <a href="mailto:KarimKhaledIbrahim2003@gmail.com" class="btn btn-outline">Mail me</a>
+            </div>
           </div>
           <div class="about-image">
             <div class="profile-image-wrapper">
               <img src="../img/profile.jpg" alt="Karim Ibrahim" />
             </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="highlights-section" id="contact">
-      <div class="container">
-        <div class="section-header modern-header">
-          <h2>Contact</h2>
-          <div class="section-line"></div>
-          <p class="section-subtitle">Bel, stuur een WhatsApp of mail me</p>
-        </div>
-        <div class="ws-contact">
-          <div class="contact-details">
-            <div class="contact-item">
-              <i class="fas fa-phone" aria-hidden="true"></i>
-              <div>
-                <h3>Telefoon en WhatsApp</h3>
-                <p><a href="tel:+32498187155">+32 498 18 71 55</a></p>
-              </div>
-            </div>
-            <div class="contact-item">
-              <i class="fas fa-envelope" aria-hidden="true"></i>
-              <div>
-                <h3>Mail</h3>
-                <p><a href="mailto:KarimKhaledIbrahim2003@gmail.com">KarimKhaledIbrahim2003@gmail.com</a></p>
-              </div>
-            </div>
-            <div class="contact-item">
-              <i class="fas fa-location-dot" aria-hidden="true"></i>
-              <div>
-                <h3>Regio</h3>
-                <p>Antwerpen</p>
-              </div>
-            </div>
-            <!-- Ondernemingsnummer toevoegen zodra je het hebt:
-            <div class="contact-item">
-              <i class="fas fa-building" aria-hidden="true"></i>
-              <div>
-                <h3>Ondernemingsnummer</h3>
-                <p>BE 0XXX.XXX.XXX</p>
-              </div>
-            </div>
-            -->
-          </div>
-          <div class="ws-actions">
-            <a href="tel:+32498187155" class="btn btn-primary"
-              ><i class="fas fa-phone" aria-hidden="true"></i> Bel me</a
-            >
-            <a href="https://wa.me/32498187155" class="btn btn-primary"
-              ><i class="fab fa-whatsapp" aria-hidden="true"></i> WhatsApp</a
-            >
-            <a href="mailto:KarimKhaledIbrahim2003@gmail.com" class="btn btn-outline"
-              ><i class="fas fa-envelope" aria-hidden="true"></i> Mail me</a
-            >
           </div>
         </div>
       </div>

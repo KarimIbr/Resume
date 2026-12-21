@@ -2199,7 +2199,6 @@ body.no-scroll {
 .ws-demo .project-preview { display: block; max-width: none; min-width: 0; margin-bottom: 15px; }
 .ws-demo .project-preview img { display: block; }
 .ws-demo .tag { margin-bottom: 6px; }
-.ws-contact { max-width: 640px; margin: 0 auto; }
 .dark-mode .ws-intro h1,
 .dark-mode .ws-demo { color: #f8fafc; }
 .ws-grid { grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); }
@@ -2226,7 +2225,31 @@ body.no-scroll {
   .modern-nav .container { flex-wrap: wrap; }
   .modern-nav .nav-links { order: 3; width: 100%; justify-content: center; padding-top: 8px; }
 }
-.ws-contact .contact-item { flex-direction: row; align-items: flex-start; text-align: left; }
-.ws-contact .contact-item i { margin: 5px 15px 0 0; }
-.ws-contact .contact-item p { word-break: break-word; }
-.ws-contact .contact-item h3 { font-size: 1.1rem; margin-bottom: 5px; color: var(--dark-color); }
+.ws-label {
+  font-size: 1.5rem;
+  margin: 60px 0 4px;
+  color: var(--dark-color);
+}
+.ws-sub { color: var(--gray-color); margin-bottom: 20px; }
+.ws-contact-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px 30px;
+  margin-top: 40px;
+  padding: 20px 24px;
+  border-radius: var(--border-radius-lg);
+  background: #f8f9fa;
+  box-shadow: var(--card-shadow);
+}
+.dark-mode .ws-contact-bar { background: #2d3748; }
+.ws-contact-info { display: flex; flex-wrap: wrap; gap: 6px 24px; }
+.ws-contact-info p { margin: 0; color: var(--gray-color); word-break: break-word; }
+.ws-contact-info i { color: var(--primary-color); margin-right: 6px; }
+.ws-steps .highlight-card,
+.ws-grid .highlight-card { margin: 0; }
+@media (max-width: 576px) {
+  .ws-contact-bar { padding: 18px 16px; }
+  .ws-contact-info p { font-size: 0.9rem; }
+}
