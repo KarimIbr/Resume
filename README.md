@@ -14,9 +14,13 @@ A clean, modern, and responsive personal portfolio website. This website showcas
 
 - **index.html** - Home page
 - **about/**, **skills/**, **projects/**, **experience/**, **resume/**, **contact/** - Clean URL page folders, each containing an `index.html`
-- **css/styles.css** and **css/modern.css** - Shared styling
+- **css/site.css** - Shared styling, day and night colours
+- **js/boot.js** - Sets the theme and language before the first paint
 - **js/components.js** - Shared navigation and footer components
-- **js/main.js** - Shared interactive behavior
+- **js/main.js** - Language switch, theme, menu, project filter, contact form
+- **js/street.js** - Shows the 3D street (three.js from a CDN)
+- **models/** - The street's shape (`.glb`) and its baked day and night light (`.webp`)
+- **blender/street.py** - Builds and bakes the street: `blender --background --python blender/street.py -- street` (or `-- shops`)
 - **img/** - Directory for images
 - **Karim-Ibrahim-Resume.pdf** - Resume file
 
@@ -28,6 +32,10 @@ A clean, modern, and responsive personal portfolio website. This website showcas
 4. Update social media links and contact information
 5. Deploy to your preferred hosting platform
 
+## Languages
+
+Pages are written in English, `/websites/` in Dutch. The other language sits next to the text in `data-nl` or `data-en`, so change both when you edit a text.
+
 ## URLs
 
 The site uses directory-based clean URLs for static hosting:
@@ -38,6 +46,7 @@ The site uses directory-based clean URLs for static hosting:
 - `/experience/`
 - `/resume/`
 - `/contact/`
+- `/websites/`
 
 ## Customization
 

@@ -3,358 +3,104 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Projects - Karim Ibrahim</title>
-    <link rel="stylesheet" href="../css/styles.css" />
-    <link rel="stylesheet" href="../css/modern.css?v=2" />
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
-    />
-    <!-- AOS Animation Library -->
-    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
-    <!-- Google Fonts -->
+    <title data-nl="Projecten - Karim Ibrahim">Projects - Karim Ibrahim</title>
+    <meta name="description" content="Software, data and AI projects by Karim Ibrahim." data-nl-content="Software-, data- en AI-projecten van Karim Ibrahim." />
+    <script src="/js/boot.js?v=1"></script>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Montserrat:wght@400;500;600;700;800&display=swap"
-      rel="stylesheet"
-    />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&display=swap" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+    <link rel="stylesheet" href="/css/site.css?v=1" />
   </head>
   <body>
     <div data-site-header></div>
-
-    <section id="projects" class="section page-section">
-      <div class="container">
-        <div class="section-header modern-header" data-aos="fade-up">
-          <h2>My Projects</h2>
-          <div class="section-line"></div>
-          <p class="section-subtitle">Work I've done</p>
+    <main>
+<section class="page-head">
+        <div class="wrap">
+          <h1 data-nl="Projecten">Projects</h1>
+          
+          
         </div>
-        <div class="projects-filter" data-aos="fade-up" data-aos-delay="200">
-          <button class="filter-btn active" data-filter="all">All</button>
-          <button class="filter-btn" data-filter="web">Web</button>
-          <button class="filter-btn" data-filter="app">App</button>
-          <button class="filter-btn" data-filter="vr">VR/Game</button>
-          <button class="filter-btn" data-filter="design">Design</button>
-        </div>
-        <div class="projects-grid">
-          <!-- Project 1 - AP Skills and Curriculum Analyzer -->
-          <div
-            class="project-card"
-            data-category="app"
-            data-aos="zoom-in"
-            data-aos-delay="100"
-          >
-            <div class="project-image">
-              <img src="../img/APAPP.jpg" alt="AP skills and curriculum analyzer" />
-              <div class="image-placeholder">
-                <i class="fas fa-chart-network"></i>
-                <p>AP Skills Analyzer</p>
-              </div>
-              <div class="project-overlay">
-                <div class="project-links">
-                  <a href="#" class="btn btn-circle" aria-label="AP analyzer source code"
-                    ><i class="fab fa-github"></i
-                  ></a>
-                  <a href="#" class="btn btn-circle" aria-label="AP analyzer project details"
-                    ><i class="fas fa-external-link-alt"></i
-                  ></a>
-                </div>
-              </div>
-            </div>
-            <div class="project-info">
-              <span class="project-category">Data &amp; AI Application</span>
-              <h3>AP Skills and Curriculum Analyzer</h3>
-              <p>
-                A school project that collected skills from job vacancies and
-                AP Hogeschool courses, normalized equivalent terms such as JS
-                and JavaScript, clustered related skills, and compared industry
-                demand with the curriculum to identify covered and missing
-                skills.
-              </p>
-              <div class="tech-stack">
-                <span class="tech-badge">Python</span>
-                <span class="tech-badge">Machine Learning</span>
-                <span class="tech-badge">Data Analysis</span>
-                <span class="tech-badge">Clustering</span>
-              </div>
-              <div class="project-timeline">Academic project</div>
-            </div>
+      </section>
+      <section class="block">
+        <div class="wrap">
+          <div class="filters">
+            <button type="button" data-filter="all" aria-pressed="true" data-nl="Alles">All</button>
+            <button type="button" data-filter="data" aria-pressed="false" data-nl="Data en AI">Data and AI</button>
+            <button type="button" data-filter="web" aria-pressed="false">Web</button>
+            <button type="button" data-filter="app" aria-pressed="false">App</button>
+            <button type="button" data-filter="vr" aria-pressed="false">VR</button>
           </div>
-
-          <!-- Project 1 - Steelduxx -->
-          <div
-            class="project-card"
-            data-category="web"
-            data-aos="zoom-in"
-            data-aos-delay="200"
-          >
-            <div class="project-image">
-              <img
-                src="../img/project-steelduxx.jpg"
-                alt="Steelduxx Customer Portal"
-              />
-              <div class="image-placeholder">
-                <i class="fas fa-globe"></i>
-                <p>Steelduxx Track & Trace</p>
-              </div>
-              <div class="project-overlay">
-                <div class="project-links">
-                  <a href="#" class="btn btn-circle"
-                    ><i class="fab fa-github"></i
-                  ></a>
-                  <a href="#" class="btn btn-circle"
-                    ><i class="fas fa-external-link-alt"></i
-                  ></a>
-                </div>
-              </div>
-            </div>
-            <div class="project-info">
-              <span class="project-category">Web Development</span>
-              <h3>Customer Portal For Steelduxx</h3>
-              <p>
-                A track and trace website allowing users to track orders and
-                their live locations, create new orders, register accounts, and
-                obtain admin approval for accounts and orders with robust
-                security features.
-              </p>
-              <div class="tech-stack">
-                <span class="tech-badge">Angular</span>
-                <span class="tech-badge">Spring Boot</span>
-                <span class="tech-badge">Java</span>
-                <span class="tech-badge">MySQL</span>
-              </div>
-              <div class="project-timeline">01/2024 - 06/2024</div>
-            </div>
-          </div>
-
-          <!-- Project 3 - Tennis App -->
-          <div
-            class="project-card"
-            data-category="app"
-            data-aos="zoom-in"
-            data-aos-delay="300"
-          >
-            <div class="project-image">
-              <img src="../img/project-tennis.jpg" alt="Tennis Match Finder" />
-              <div class="image-placeholder">
-                <i class="fas fa-table-tennis"></i>
-                <p>Tennis Match Finder</p>
-              </div>
-              <div class="project-overlay">
-                <div class="project-links">
-                  <a href="#" class="btn btn-circle"
-                    ><i class="fab fa-github"></i
-                  ></a>
-                  <a href="#" class="btn btn-circle"
-                    ><i class="fas fa-external-link-alt"></i
-                  ></a>
-                </div>
-              </div>
-            </div>
-            <div class="project-info">
-              <span class="project-category">Mobile App</span>
-              <h3>Tennis Match Finder</h3>
-              <p>
-                A mobile app allowing users to register, search for tennis
-                matches in specific fields, and join matches on specific dates.
-                Users can create matches, invite others, or join random public
-                matches.
-              </p>
-              <div class="tech-stack">
-                <span class="tech-badge">Flutter</span>
-                <span class="tech-badge">Firebase</span>
-                <span class="tech-badge">Dart</span>
-              </div>
-              <div class="project-timeline">02/2024 - Present</div>
-            </div>
-          </div>
-
-          <!-- Project 4 - Cardiff Health (Now Design) -->
-          <div
-            class="project-card"
-            data-category="design"
-            data-aos="zoom-in"
-            data-aos-delay="400"
-          >
-            <div class="project-image">
-              <img src="../img/project-cardiff.jpg" alt="Cardiff Healthcare App" />
-              <div class="image-placeholder">
-                <i class="fas fa-paint-brush"></i>
-                <p>Healthcare App Design</p>
-              </div>
-              <div class="project-overlay">
-                <div class="project-links">
-                  <a href="#" class="btn btn-circle"
-                    ><i class="fab fa-github"></i
-                  ></a>
-                  <a href="#" class="btn btn-circle"
-                    ><i class="fas fa-external-link-alt"></i
-                  ></a>
-                </div>
-              </div>
-            </div>
-            <div class="project-info">
-              <span class="project-category">UI/UX Design</span>
-              <h3>Cardiff Healthcare App</h3>
-              <p>
-                An international project creating a prototype healthcare app
-                design that helps support workers track individuals under care.
-                The design focuses on allowing families to monitor care quality
-                and helping caretakers plan daily activities, meals, medication,
-                and more.
-              </p>
-              <div class="tech-stack">
-                <span class="tech-badge">Figma</span>
-                <span class="tech-badge">Research</span>
-                <span class="tech-badge">Presentation</span>
-              </div>
-              <div class="project-timeline">04/2024</div>
-            </div>
-          </div>
-
-          <!-- Project 5 - GATAM -->
-          <div
-            class="project-card"
-            data-category="web"
-            data-aos="zoom-in"
-            data-aos-delay="500"
-          >
-            <div class="project-image">
-              <img src="../img/project-gatam.jpg" alt="GATAM Teaching Platform" />
-              <div class="image-placeholder">
-                <i class="fas fa-graduation-cap"></i>
-                <p>GATAM Platform</p>
-              </div>
-              <div class="project-overlay">
-                <div class="project-links">
-                  <a href="#" class="btn btn-circle"
-                    ><i class="fab fa-github"></i
-                  ></a>
-                  <a href="#" class="btn btn-circle"
-                    ><i class="fas fa-external-link-alt"></i
-                  ></a>
-                </div>
-              </div>
-            </div>
-            <div class="project-info">
-              <span class="project-category">Web Development</span>
-              <h3>GATAM Teaching Platform</h3>
-              <p>
-                An educational platform where students can log in and complete
-                learning modules, while staff can handle administrative tasks
-                and monitor student progress. Built as a school project using
-                Microsoft technologies.
-              </p>
-              <div class="tech-stack">
-                <span class="tech-badge">C#</span>
-                <span class="tech-badge">ASP.NET</span>
-                <span class="tech-badge">Blazor</span>
-                <span class="tech-badge">HTML/CSS</span>
-              </div>
-              <div class="project-timeline">09/2024 - 01/2025</div>
-            </div>
-          </div>
-
-          <!-- Project 6 - VR Racing Game -->
-          <div
-            class="project-card"
-            data-category="vr"
-            data-aos="zoom-in"
-            data-aos-delay="600"
-          >
-            <div class="project-image">
-              <img src="../img/project-vr-racing.jpg" alt="VR Racing Game" />
-              <div class="image-placeholder">
-                <i class="fas fa-gamepad"></i>
-                <p>VR Racing Game</p>
-              </div>
-              <div class="project-overlay">
-                <div class="project-links">
-                  <a href="#" class="btn btn-circle"
-                    ><i class="fab fa-github"></i
-                  ></a>
-                  <a href="#" class="btn btn-circle"
-                    ><i class="fas fa-external-link-alt"></i
-                  ></a>
-                </div>
-              </div>
-            </div>
-            <div class="project-info">
-              <span class="project-category">VR Game Development</span>
-              <h3>VR Racing Game with AI</h3>
-              <p>
-                Developed a VR racing game with AI-powered opponents using ML
-                agents. The project involved creating immersive racing
-                experiences with realistic physics and competitive AI racers
-                trained through machine learning.
-              </p>
-              <div class="tech-stack">
-                <span class="tech-badge">Unity</span>
-                <span class="tech-badge">C#</span>
-                <span class="tech-badge">ML Agents</span>
-                <span class="tech-badge">VR</span>
-              </div>
-              <div class="project-timeline">01/2024 - 06/2024</div>
-            </div>
-          </div>
-
-          <!-- Project 6 - James Ensor VR Experience -->
-          <div
-            class="project-card"
-            data-category="vr"
-            data-aos="zoom-in"
-            data-aos-delay="600"
-          >
-            <div class="project-image">
-              <img
-                src="../img/project-ensor.jpg"
-                alt="James Ensor VR Experience"
-              />
-              <div class="image-placeholder">
-                <i class="fas fa-vr-cardboard"></i>
-                <p>Ensor VR Experience</p>
-              </div>
-              <div class="project-overlay">
-                <div class="project-links">
-                  <a href="#" class="btn btn-circle"
-                    ><i class="fab fa-github"></i
-                  ></a>
-                  <a href="#" class="btn btn-circle"
-                    ><i class="fas fa-external-link-alt"></i
-                  ></a>
-                </div>
-              </div>
-            </div>
-            <div class="project-info">
-              <span class="project-category">VR Experience</span>
-              <h3>James Ensor Interactive VR</h3>
-              <p>
-                Collaborated with students from diverse fields including
-                medicine, fashion, and journalism to create an interactive VR
-                experience about artist James Ensor. This cross-disciplinary
-                project emphasized teamwork and effective communication.
-              </p>
-              <div class="tech-stack">
-                <span class="tech-badge">Unity</span>
-                <span class="tech-badge">C#</span>
-                <span class="tech-badge">VR</span>
-                <span class="tech-badge">Teamwork</span>
-              </div>
-              <div class="project-timeline">09/2024 - 01/2025</div>
-            </div>
+          <div class="projects">
+            <article class="project" id="unloyal" data-category="web">
+              <div class="shot"><img src="/img/project-unloyal-journey.jpg" alt="Unloyal Journey website with clothing on 3D racks" data-nl-alt="Website van Unloyal Journey met kleding op 3D-rekken" width="1200" height="675" loading="lazy" /></div>
+              <h2>Unloyal Journey</h2>
+              <p class="when">12/2026</p>
+              <p data-nl="Een website voor het kledingmerk van een vriend, voor de eerste collectie. Bezoekers bekijken de hoodies, joggers, polo&#x27;s en T-shirts op 3D-kledingrekken en schrijven zich in op een wachtlijst.">A website for a friend's clothing brand, ahead of its first drop. Visitors browse the hoodies, joggers, polos and tees on 3D clothing racks and join a waitlist for first access.</p>
+              <p class="tech">JavaScript, Node.js, Three.js, Blender, SQLite</p>
+            </article>
+            <article class="project" id="egypt" data-category="web">
+              <div class="shot"><img src="/img/project-egypt-day-tours.jpg" alt="Home page of Egypt Day Tours" data-nl-alt="Startpagina van Egypt Day Tours" width="1200" height="675" loading="lazy" /></div>
+              <h2>Egypt Day Tours</h2>
+              <p class="when">12/2026</p>
+              <p data-nl="Een webapp om dagtours te boeken in Luxor, Aswan en Hurghada. Klanten zoeken tours, boeken een datum en krijgen een bevestiging per e-mail. Beheerders regelen tours, plaatsen per dag en boekingen.">A web app for booking day tours in Luxor, Aswan and Hurghada. Customers search tours, book a date and get confirmation emails. Admins manage tours, places per day and bookings.</p>
+              <p class="tech">JavaScript, Node.js, SQLite</p>
+            </article>
+            <article class="project" id="analyzer" data-category="data">
+              <div class="shot"><img src="/img/APAPP.jpg" alt="Screenshot of the skills analyzer" data-nl-alt="Screenshot van de skills analyzer" width="1200" height="630" loading="lazy" /></div>
+              <h2>AP Skills and Curriculum Analyzer</h2>
+              <p class="when">2025 - 2026</p>
+              <p data-nl="Een schoolproject dat vaardigheden haalde uit vacatures en vakken van AP Hogeschool, termen zoals JS en JavaScript samenvoegde, verwante vaardigheden groepeerde en toonde welke gevraagde vaardigheden de opleiding wel of niet behandelt.">A school project that collected skills from job vacancies and AP Hogeschool courses, treated terms such as JS and JavaScript as the same skill, clustered related skills, and showed which in-demand skills the curriculum covers or misses.</p>
+              <p class="tech" data-nl="Python, machine learning, data-analyse, clustering">Python, machine learning, data analysis, clustering</p>
+            </article>
+            <article class="project" id="flights" data-category="data">
+              <div class="shot"><img src="/img/project-flights.png" alt="Bar chart of average weather delay per temperature zone" data-nl-alt="Staafdiagram van de gemiddelde weersvertraging per temperatuurzone" width="698" height="477" loading="lazy" /></div>
+              <h2 data-nl="Vluchtvertragingen en weer">Flight Delays and Weather</h2>
+              <p class="when">11/2025 - 12/2025</p>
+              <p data-nl="Vluchtgegevens van 2024 gecombineerd met gegevens over weer en luchtkwaliteit, om te testen of die vertragingen verklaren. Ik heb de datasets opgeschoond en samengevoegd in PySpark en de resultaten gevisualiseerd. Maandgemiddelden van het weer hingen bijna niet samen met vertragingen.">Combined 2024 flight data with weather and air quality data to test whether they explain flight delays. I cleaned and joined the datasets in PySpark and visualized the results. Monthly weather averages showed almost no correlation with delays.</p>
+              <p class="tech">Python, PySpark, Seaborn, Folium</p>
+              <p><a href="https://github.com/KarimIbr/Data-Visualization" data-nl="Bekijk de code op GitHub">View code on GitHub</a></p>
+            </article>
+            <article class="project" id="steelduxx" data-category="web">
+              <div class="shot logo"><img src="/img/project-steelduxx.jpg" alt="Steelduxx customer portal" data-nl-alt="Klantenportaal van Steelduxx" width="489" height="367" loading="lazy" /></div>
+              <h2 data-nl="Klantenportaal voor Steelduxx">Customer Portal for Steelduxx</h2>
+              <p class="when">01/2024 - 06/2024</p>
+              <p data-nl="Een track-and-tracewebsite waarop klanten hun bestellingen en live locaties volgen, nieuwe bestellingen plaatsen en een account aanvragen. Beheerders keuren accounts en bestellingen goed.">A track and trace website where customers follow their orders and live locations, create new orders and register accounts. Admins approve accounts and orders.</p>
+              <p class="tech">Angular, Spring Boot, Java, MySQL</p>
+            </article>
+            <article class="project" id="gatam" data-category="web">
+              <div class="shot logo"><img src="/img/project-gatam.jpg" alt="GATAM teaching platform" data-nl-alt="GATAM leerplatform" width="1181" height="886" loading="lazy" /></div>
+              <h2 data-nl="GATAM leerplatform">GATAM Teaching Platform</h2>
+              <p class="when">09/2024 - 01/2025</p>
+              <p data-nl="Een leerplatform waarop studenten inloggen en modules afwerken, terwijl medewerkers de administratie doen en de vooruitgang volgen. Gemaakt als schoolproject met Microsoft-technologie.">A learning platform where students log in and complete modules, while staff handle administration and follow student progress. Built as a school project with Microsoft technologies.</p>
+              <p class="tech">C#, ASP.NET, Blazor, HTML/CSS</p>
+            </article>
+            <article class="project" id="tennis" data-category="app">
+              <div class="shot"><img src="/img/project-tennis.jpg" alt="Tennis Match Finder app" data-nl-alt="De app Tennis Match Finder" width="1200" height="900" loading="lazy" /></div>
+              <h2>Tennis Match Finder</h2>
+              <p class="when">02/2024 - 05/2024</p>
+              <p data-nl="Een mobiele app om tenniswedstrijden te zoeken per terrein en datum. Gebruikers maken wedstrijden aan, nodigen anderen uit of doen mee met openbare wedstrijden.">A mobile app for finding tennis matches by court and date. Users create matches, invite others or join public ones.</p>
+              <p class="tech">Flutter, Dart, Firebase</p>
+            </article>
+            <article class="project" id="racing" data-category="vr">
+              <div class="shot icon"><i class="fas fa-flag-checkered" aria-hidden="true"></i></div>
+              <h2 data-nl="VR-racegame met AI">VR Racing Game with AI</h2>
+              <p class="when">01/2024 - 06/2024</p>
+              <p data-nl="Een VR-racegame met realistische fysica, waarin je racet tegen AI-tegenstanders die met machine learning zijn getraind.">A VR racing game with realistic physics, where you race against AI opponents trained through machine learning.</p>
+              <p class="tech">Unity, C#, ML-Agents, VR</p>
+            </article>
           </div>
         </div>
-      </div>
-    </section>
-
+      </section>
+      <section class="block band">
+        <div class="wrap">
+          <h2 data-nl="Samenwerken?">Want to work together?</h2>
+          <div class="actions"><a class="btn" href="/contact/" data-nl="Contacteer mij">Contact me</a></div>
+        </div>
+      </section>
+    </main>
     <div data-site-footer></div>
-
-    <!-- AOS Animation Library -->
-    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
-    <!-- TypedJS Library -->
-    <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
-    <script src="../js/components.js?v=4"></script>
-    <script src="../js/main.js"></script>
+    <script src="/js/components.js?v=5"></script>
+    <script src="/js/main.js?v=2"></script>
   </body>
 </html>

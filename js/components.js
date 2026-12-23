@@ -1,102 +1,44 @@
 (() => {
-  const navigationItems = [
-    ['index.html', 'Home'],
-    ['about.html', 'About'],
-    ['skills.html', 'Skills'],
-    ['projects.html', 'Projects'],
-    ['experience.html', 'Experience'],
-    ['resume.html', 'Resume'],
-    ['contact.html', 'Contact'],
-    ['websites.html', 'Websites voor zaken']
+  // [path, English, Dutch]
+  const pages = [
+    ['/', 'Home', 'Home'],
+    ['/about/', 'About', 'Over mij'],
+    ['/skills/', 'Skills', 'Vaardigheden'],
+    ['/projects/', 'Projects', 'Projecten'],
+    ['/experience/', 'Experience', 'Ervaring'],
+    ['/resume/', 'Resume', 'Cv'],
+    ['/contact/', 'Contact', 'Contact'],
+    ['/websites/', 'Websites for shops', 'Websites voor zaken']
   ];
-
-  const currentPage = window.location.pathname.replace(/\/$/, '');
-  const navigationMarkup = navigationItems
-    .map(([href, label]) => {
-      const path = href === 'index.html' ? '/' : `/${href.replace('.html', '')}/`;
-      return `<li><a href="${path}">${label}</a></li>`;
-    })
+  const both = (en, nl) => `data-en="${en}" data-nl="${nl}"`;
+  const links = pages
+    .map(([path, en, nl]) => `<li><a href="${path}" ${path === location.pathname ? 'aria-current="page"' : ''} ${both(en, nl)}>${en}</a></li>`)
     .join('');
 
-  const header = document.querySelector('[data-site-header]');
-  if (header) {
-    header.outerHTML = `
-      <nav class="navbar modern-nav" aria-label="Primary navigation">
-        <div class="container">
-          <a class="logo" href="/" aria-label="Karim Ibrahim home">
-            <span class="logo-text">Karim Ibrahim</span>
-            <span class="logo-dot" aria-hidden="true"></span>
-          </a>
-          <ul class="nav-links">${navigationMarkup}</ul>
-          <button class="theme-toggle" type="button" aria-label="Toggle dark mode" aria-pressed="false">
-            <i class="fas fa-moon" aria-hidden="true"></i>
-          </button>
-          <button class="hamburger" type="button" aria-label="Open navigation" aria-expanded="false">
-            <span class="bar"></span>
-            <span class="bar"></span>
-            <span class="bar"></span>
-          </button>
+  document.querySelector('[data-site-header]').outerHTML = `
+    <header class="site-header">
+      <div class="wrap">
+        <a class="logo" href="/">Karim Ibrahim</a>
+        <nav id="site-nav" aria-label="Menu"><ul>${links}</ul></nav>
+        <div class="tools">
+          <button class="lang-toggle" type="button"></button>
+          <button class="theme-toggle" type="button"><i aria-hidden="true"></i></button>
+          <button class="menu-toggle" type="button" aria-controls="site-nav" aria-expanded="false"><i class="fas fa-bars" aria-hidden="true"></i></button>
         </div>
-      </nav>`;
+      </div>
+    </header>`;
 
-    document.querySelectorAll('.nav-links a').forEach(link => {
-      if (link.getAttribute('href').replace(/\/$/, '') === currentPage) {
-        link.classList.add('active');
-        link.setAttribute('aria-current', 'page');
-      }
-    });
-  }
-
-  const footer = document.querySelector('[data-site-footer]');
-  if (footer) {
-    footer.outerHTML = `
-      <footer class="footer modern-footer">
-        <div class="container">
-          <div class="footer-content">
-            <div class="footer-info">
-              <div class="footer-logo">
-                <h3>Karim Ibrahim</h3>
-                <p>IT and AI Developer</p>
-              </div>
-              <p class="footer-tagline">Creating innovative digital solutions</p>
-              <div class="social-links" aria-label="Social links">
-                <a href="https://github.com/KarimIbr" aria-label="GitHub"><i class="fab fa-github" aria-hidden="true"></i></a>
-                <a href="https://www.linkedin.com/in/karim-khaled-ibrahim/" aria-label="LinkedIn"><i class="fab fa-linkedin" aria-hidden="true"></i></a>
-                <a href="mailto:KarimKhaledIbrahim2003@gmail.com" aria-label="Email Karim Ibrahim"><i class="fas fa-envelope" aria-hidden="true"></i></a>
-              </div>
-            </div>
-            <div class="footer-links">
-              <div class="link-group">
-                <h4>Quick Links</h4>
-                <ul>
-                  <li><a href="/">Home</a></li>
-                  <li><a href="/about/">About</a></li>
-                  <li><a href="/skills/">Skills</a></li>
-                  <li><a href="/projects/">Projects</a></li>
-                </ul>
-              </div>
-              <div class="link-group">
-                <h4>More</h4>
-                <ul>
-                  <li><a href="/experience/">Experience</a></li>
-                  <li><a href="/resume/">Resume</a></li>
-                  <li><a href="/contact/">Contact</a></li>
-                </ul>
-              </div>
-              <div class="link-group">
-                <h4>Contact</h4>
-                <ul class="contact-info">
-                  <li><i class="fas fa-map-marker-alt" aria-hidden="true"></i> Antwerp, Belgium</li>
-                  <li><i class="fas fa-envelope" aria-hidden="true"></i> KarimKhaledIbrahim2003@gmail.com</li>
-                </ul>
-              </div>
-            </div>
-          </div>
-          <div class="footer-bottom">
-            <p>&copy; ${new Date().getFullYear()} Karim Ibrahim. All rights reserved.</p>
-            <a href="#" class="back-to-top" aria-label="Back to top"><i class="fas fa-arrow-up" aria-hidden="true"></i></a>
-          </div>
-        </div>
-      </footer>`;
-  }
+  document.querySelector('[data-site-footer]').outerHTML = `
+    <footer class="site-footer">
+      <div class="wrap">
+        <p class="footer-name">Karim Ibrahim<br><span ${both('IT and AI developer in Antwerp', 'IT en AI developer in Antwerpen')}>IT and AI developer in Antwerp</span></p>
+        <ul class="footer-links">${links}</ul>
+        <ul class="footer-contact">
+          <li><a href="mailto:KarimKhaledIbrahim2003@gmail.com">KarimKhaledIbrahim2003@gmail.com</a></li>
+          <li><a href="https://github.com/KarimIbr">GitHub</a></li>
+          <li><a href="https://www.linkedin.com/in/karim-khaled-ibrahim/">LinkedIn</a></li>
+          <li>&copy; ${new Date().getFullYear()} Karim Ibrahim</li>
+        </ul>
+      </div>
+    </footer>`;
 })();
